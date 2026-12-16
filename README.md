@@ -61,6 +61,10 @@ mini-cordis/
 
 ## 在线文档站（推荐）
 
+**[https://jigsaw-wxf.github.io/mini-cordis/](https://jigsaw-wxf.github.io/mini-cordis/)** —— 无需安装任何环境，直接在线访问。
+
+如果想本地跑：
+
 ```bash
 npm install          # 仓库根目录，安装 VitePress
 npm run docs:dev     # http://localhost:5173/

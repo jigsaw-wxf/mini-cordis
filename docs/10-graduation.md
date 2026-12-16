@@ -25,9 +25,8 @@
 
 ## 10.2 dsh 的分发体系：Profile + Bundle
 
-你之前问过「中台插件市场」的问题，这里给出 dsh 原生答案。
-
-dsh 的插件分发不是靠 npm registry，而是两层结构：
+学完插件框架，一个自然的问题是：**插件怎么分发、怎么让普通用户安装？**
+dsh 给出的答案不是 npm registry，而是两层结构：
 
 **Bundle（配置行）**：一个插件 + 它的配置，写成 cordis.yml 里的一行：
 
@@ -69,7 +68,7 @@ flowchart TB
     Bundle --> PROF
 ```
 
-**这直接回答了插件市场的问题**：
+**用这套机制，插件市场可以这样搭**：
 
 1. 你的中台上传插件 → 存 tarball，生成下载 URL
 2. 客户端插件市场 → 拉 URL，写进本地 profile 的 bundle 列表

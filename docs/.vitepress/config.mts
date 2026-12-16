@@ -7,6 +7,9 @@ export default withMermaid(
     title: 'mini-cordis',
     description: '用 DeepSeek Harness 的 Cordis 框架，从零构建一个完整的 Agent 运行时',
 
+    // GitHub Pages 部署在子路径 /mini-cordis/ 下
+    base: '/mini-cordis/',
+
     // 章节文档里的「本章代码」链接指向 ../code/chNN/ 下的 .ts 文件，
     // 默认链接检查会误报死链；代码链接以纯文本展示路径即可
     ignoreDeadLinks: [/code\/ch\d+/],
