@@ -1,0 +1,29 @@
+{
+  "name": "mini-cordis-code",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "mini-cordis tutorial code — runnable examples for each chapter",
+  "scripts": {
+    "ch01": "node --import tsx ch01/run.ts",
+    "ch02": "node --import tsx ch02/run.ts",
+    "ch03": "node --import tsx ch03/run.ts",
+    "ch04": "node --import tsx ch04/run.ts",
+    "ch05": "node --import tsx ch05/run.ts",
+    "ch06": "node --import tsx ch06/run.ts",
+    "ch07": "node --import tsx ch07/run.ts",
+    "ch08": "node --import tsx ch08/run.ts",
+    "ch09": "node --import tsx ch09/run.ts"
+  },
+  "dependencies": {
+    "@cordisjs/fs": "^2.0.0-rc.2",
+    "@cordisjs/fs-node": "^1.0.0-rc.0",
+    "@cordisjs/include": "^2.0.0-rc.2",
+    "@cordisjs/spec": "^1.0.0-rc.0",
+    "cordis": "4.0.0-rc.15"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

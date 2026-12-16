@@ -1,0 +1,19 @@
+# mini-dsh 组合清单：8 个插件组装出完整运行时
+# 注意顺序：llm/tools/session 是服务定义，provider-mock 是 Provider，
+# agent 依赖三者，driver 最后启动（inject 保证就绪顺序，第 3 章）
+- id: llm
+  name: './llm-provider.ts'
+- id: tools
+  name: './tools-provider.ts'
+- id: session
+  name: './session-provider.ts'
+- id: provider-mock
+  name: './provider-mock.ts'
+- id: agent
+  name: './agent-provider.ts'
+- id: greet-tool
+  name: './greet-tool.ts'
+- id: session-logger
+  name: './session-logger.ts'
+- id: driver
+  name: './driver.ts'

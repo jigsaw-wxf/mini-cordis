@@ -1,0 +1,18 @@
+{
+  "name": "mini-cordis",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cordis 渐进式教程 — 用 DeepSeek Harness 的插件框架从零构建 Agent 运行时",
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs --host",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "debug": "^4.4.3",
+    "mermaid": "^11.17.2",
+    "vitepress": "^1.6.3",
+    "vitepress-plugin-mermaid": "^2.0.17"
+  }
+}
